@@ -2,21 +2,35 @@
   "schema": 1,
   "product": "zephyr-s3-4m",
   "latest": {
-    "version": "0.5.0",
+    "version": "0.6.0",
     "date": "2026-12-13",
-    "title": "局域网 Web 控制台",
+    "title": "多 Wi-Fi 记忆与自动选网",
     "notes": [
-      "同一局域网内，在浏览器输入 http://板子IP/ 打开控制台，无需安装软件。",
-      "ESP32-S3 主动推送 Wi-Fi 信号、运行时间、BOOT 按键和蓝牙状态。",
-      "网页可切换 LED2 常亮、闪烁和关闭，调节亮灭间隔。重启恢复 500 毫秒。",
-      "仅在可信局域网使用。能访问板子的设备均可查看状态和控制 LED。"
+      "最多记住 8 个验证成功的 Wi-Fi，开机或掉线后优先连接信号最强的已保存网络，失败时继续尝试其他网络。",
+      "手动配网优先，本次连接期间不会因信号变化自动切换。下次重启或掉线后重新按信号选择。",
+      "自动保留旧版的当前网络。已被旧版覆盖的其他网络需重新配网一次。"
     ],
-    "file": "firmware/v0.5.0.bin",
-    "size": 805180,
-    "sha256": "5aa5e0ac60e71eaedc8c009a5b60c8f5e10f8618bd809856b781484b1347f9fe",
-    "proof": "53335531000500003c490c005aa5e0ac60e71eaedc8c009a5b60c8f5e10f8618bd809856b781484b1347f9feaf002b3767d69161111bfcf3a0de1d8be6c534fac7672eee13cc69971a283e3327a502f3c1d470eaf9a049ac301059e6b9db00ecc48a3ddfb09efc6b45b3bd8b"
+    "file": "firmware/v0.6.0.bin",
+    "size": 805339,
+    "sha256": "6d478a60e4b0a5d5ee2ab9a4743d69b875085a62c93be5748b55d351f0e22f78",
+    "proof": "5333553100060000db490c006d478a60e4b0a5d5ee2ab9a4743d69b875085a62c93be5748b55d351f0e22f78d516e2b9af9e645c8ed5d50fda5d0c344e94023f07d4f1ddd21334478b605b18fe39cd67119e802d42b67a201db33d9c7a88618a17332fcdd6b4b376d47b1309"
   },
   "history": [
+    {
+      "version": "0.5.0",
+      "date": "2026-12-13",
+      "title": "局域网 Web 控制台",
+      "notes": [
+        "同一局域网内，在浏览器输入 http://板子IP/ 打开控制台，无需安装软件。",
+        "ESP32-S3 主动推送 Wi-Fi 信号、运行时间、BOOT 按键和蓝牙状态。",
+        "网页可切换 LED2 常亮、闪烁和关闭，调节亮灭间隔。重启恢复 500 毫秒。",
+        "仅在可信局域网使用。能访问板子的设备均可查看状态和控制 LED。"
+      ],
+      "file": "firmware/v0.5.0.bin",
+      "size": 805180,
+      "sha256": "5aa5e0ac60e71eaedc8c009a5b60c8f5e10f8618bd809856b781484b1347f9fe",
+      "proof": "53335531000500003c490c005aa5e0ac60e71eaedc8c009a5b60c8f5e10f8618bd809856b781484b1347f9feaf002b3767d69161111bfcf3a0de1d8be6c534fac7672eee13cc69971a283e3327a502f3c1d470eaf9a049ac301059e6b9db00ecc48a3ddfb09efc6b45b3bd8b"
+    },
     {
       "version": "0.4.3",
       "date": "2026-12-13",
