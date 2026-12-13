@@ -2,20 +2,33 @@
   "schema": 1,
   "product": "zephyr-s3-4m",
   "latest": {
-    "version": "0.4.2",
+    "version": "0.4.3",
     "date": "2026-12-13",
-    "title": "Wi-Fi 升级验证",
+    "title": "板载 LED 闪烁",
     "notes": [
-      "本版仅更新版本号，功能与 0.4.1 相同。",
-      "从 0.4.1 测试时，请选择「Wi-Fi 局域网」并保持蓝牙连接。",
-      "重启后重新连接，确认固件版本为 0.4.2 且已通过自检。"
+      "上电后，GPIO2 上的 LED2 亮 500 毫秒、灭 500 毫秒，每秒闪一次。",
+      "无需连接蓝牙或 Wi-Fi。电源灯和 RGB 灯保持原有状态。"
     ],
-    "file": "firmware/v0.4.2.bin",
-    "size": 725516,
-    "sha256": "72bedf75acf1201f0fdeedd8164f2fa67ffb35a28f3c792e3dc82183d878940d",
-    "proof": "53335531000402000c120b0072bedf75acf1201f0fdeedd8164f2fa67ffb35a28f3c792e3dc82183d878940d1d02245475a72612a9cbf1e446b53a0bd26c41fd25b4802467423bdd06f6fa5df72be33ab679d25610e859c22173bb1b7b12c5629dfea0b74bd13c319669bcef"
+    "file": "firmware/v0.4.3.bin",
+    "size": 725579,
+    "sha256": "3d069cba15150231d6ff467473170b1023084454d45b61864576d1ac7b940d40",
+    "proof": "53335531000403004b120b003d069cba15150231d6ff467473170b1023084454d45b61864576d1ac7b940d40c2a90f95c3fc220e07499c226bd8578756912b5b15e4ded0fadbd49b88469ef8f95bd28aa29f5e75a5f8cce3c2fd67fe70ed264fe4aa801b7fca86e96e7ec8f8"
   },
   "history": [
+    {
+      "version": "0.4.2",
+      "date": "2026-12-13",
+      "title": "Wi-Fi 升级验证",
+      "notes": [
+        "本版仅更新版本号，功能与 0.4.1 相同。",
+        "从 0.4.1 测试时，请选择「Wi-Fi 局域网」并保持蓝牙连接。",
+        "重启后重新连接，确认固件版本为 0.4.2 且已通过自检。"
+      ],
+      "file": "firmware/v0.4.2.bin",
+      "size": 725516,
+      "sha256": "72bedf75acf1201f0fdeedd8164f2fa67ffb35a28f3c792e3dc82183d878940d",
+      "proof": "53335531000402000c120b0072bedf75acf1201f0fdeedd8164f2fa67ffb35a28f3c792e3dc82183d878940d1d02245475a72612a9cbf1e446b53a0bd26c41fd25b4802467423bdd06f6fa5df72be33ab679d25610e859c22173bb1b7b12c5629dfea0b74bd13c319669bcef"
+    },
     {
       "version": "0.4.1",
       "date": "2026-12-13",
