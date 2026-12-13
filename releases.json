@@ -2,19 +2,34 @@
   "schema": 1,
   "product": "zephyr-s3-4m",
   "latest": {
-    "version": "0.4.3",
+    "version": "0.5.0",
     "date": "2026-12-13",
-    "title": "板载 LED 闪烁",
+    "title": "局域网 Web 控制台",
     "notes": [
-      "上电后，GPIO2 上的 LED2 亮 500 毫秒、灭 500 毫秒，每秒闪一次。",
-      "无需连接蓝牙或 Wi-Fi。电源灯和 RGB 灯保持原有状态。"
+      "同一局域网内，在浏览器输入 http://板子IP/ 打开控制台，无需安装软件。",
+      "ESP32-S3 主动推送 Wi-Fi 信号、运行时间、BOOT 按键和蓝牙状态。",
+      "网页可切换 LED2 常亮、闪烁和关闭，调节亮灭间隔。重启恢复 500 毫秒。",
+      "仅在可信局域网使用。能访问板子的设备均可查看状态和控制 LED。"
     ],
-    "file": "firmware/v0.4.3.bin",
-    "size": 725579,
-    "sha256": "3d069cba15150231d6ff467473170b1023084454d45b61864576d1ac7b940d40",
-    "proof": "53335531000403004b120b003d069cba15150231d6ff467473170b1023084454d45b61864576d1ac7b940d40c2a90f95c3fc220e07499c226bd8578756912b5b15e4ded0fadbd49b88469ef8f95bd28aa29f5e75a5f8cce3c2fd67fe70ed264fe4aa801b7fca86e96e7ec8f8"
+    "file": "firmware/v0.5.0.bin",
+    "size": 805180,
+    "sha256": "5aa5e0ac60e71eaedc8c009a5b60c8f5e10f8618bd809856b781484b1347f9fe",
+    "proof": "53335531000500003c490c005aa5e0ac60e71eaedc8c009a5b60c8f5e10f8618bd809856b781484b1347f9feaf002b3767d69161111bfcf3a0de1d8be6c534fac7672eee13cc69971a283e3327a502f3c1d470eaf9a049ac301059e6b9db00ecc48a3ddfb09efc6b45b3bd8b"
   },
   "history": [
+    {
+      "version": "0.4.3",
+      "date": "2026-12-13",
+      "title": "板载 LED 闪烁",
+      "notes": [
+        "上电后，GPIO2 上的 LED2 亮 500 毫秒、灭 500 毫秒，每秒闪一次。",
+        "无需连接蓝牙或 Wi-Fi。电源灯和 RGB 灯保持原有状态。"
+      ],
+      "file": "firmware/v0.4.3.bin",
+      "size": 725579,
+      "sha256": "3d069cba15150231d6ff467473170b1023084454d45b61864576d1ac7b940d40",
+      "proof": "53335531000403004b120b003d069cba15150231d6ff467473170b1023084454d45b61864576d1ac7b940d40c2a90f95c3fc220e07499c226bd8578756912b5b15e4ded0fadbd49b88469ef8f95bd28aa29f5e75a5f8cce3c2fd67fe70ed264fe4aa801b7fca86e96e7ec8f8"
+    },
     {
       "version": "0.4.2",
       "date": "2026-12-13",
