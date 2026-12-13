@@ -2,20 +2,34 @@
   "schema": 1,
   "product": "zephyr-s3-4m",
   "latest": {
-    "version": "0.4.1",
+    "version": "0.4.2",
     "date": "2026-12-13",
-    "title": "修复微信局域网升级",
+    "title": "Wi-Fi 升级验证",
     "notes": [
-      "将 Wi-Fi 升级端口改为 18033，避开微信禁用的端口。",
-      "安装本版后，使用新版小程序可选择蓝牙直传或 Wi-Fi 局域网。",
-      "从 0.4.0 请用蓝牙升级，0.3.x 需用已配对的电脑升级一次。"
+      "本版仅更新版本号，功能与 0.4.1 相同。",
+      "从 0.4.1 测试时，请选择「Wi-Fi 局域网」并保持蓝牙连接。",
+      "重启后重新连接，确认固件版本为 0.4.2 且已通过自检。"
     ],
-    "file": "firmware/v0.4.1.bin",
+    "file": "firmware/v0.4.2.bin",
     "size": 725516,
-    "sha256": "4f3bc5f284aba399baa54b82e902cf8b7ce3a43afdca22efd6e2d3c286f7cbb1",
-    "proof": "53335531000401000c120b004f3bc5f284aba399baa54b82e902cf8b7ce3a43afdca22efd6e2d3c286f7cbb16c1b003d22ea230be9dd06178b6511bae87c0d5c65ea7d1a68b41651d4ce235b1fcec4ca0ccc0549813fb6c5dce70596b62551cb54fca622e1e5069b182b0333"
+    "sha256": "72bedf75acf1201f0fdeedd8164f2fa67ffb35a28f3c792e3dc82183d878940d",
+    "proof": "53335531000402000c120b0072bedf75acf1201f0fdeedd8164f2fa67ffb35a28f3c792e3dc82183d878940d1d02245475a72612a9cbf1e446b53a0bd26c41fd25b4802467423bdd06f6fa5df72be33ab679d25610e859c22173bb1b7b12c5629dfea0b74bd13c319669bcef"
   },
   "history": [
+    {
+      "version": "0.4.1",
+      "date": "2026-12-13",
+      "title": "修复微信局域网升级",
+      "notes": [
+        "将 Wi-Fi 升级端口改为 18033，避开微信禁用的端口。",
+        "安装本版后，使用新版小程序可选择蓝牙直传或 Wi-Fi 局域网。",
+        "从 0.4.0 请用蓝牙升级，0.3.x 需用已配对的电脑升级一次。"
+      ],
+      "file": "firmware/v0.4.1.bin",
+      "size": 725516,
+      "sha256": "4f3bc5f284aba399baa54b82e902cf8b7ce3a43afdca22efd6e2d3c286f7cbb1",
+      "proof": "53335531000401000c120b004f3bc5f284aba399baa54b82e902cf8b7ce3a43afdca22efd6e2d3c286f7cbb16c1b003d22ea230be9dd06178b6511bae87c0d5c65ea7d1a68b41651d4ce235b1fcec4ca0ccc0549813fb6c5dce70596b62551cb54fca622e1e5069b182b0333"
+    },
     {
       "version": "0.4.0",
       "date": "2026-12-13",
