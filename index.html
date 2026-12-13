@@ -6,6 +6,8 @@
 svg{color:#076e60}header span{font-weight:400;color:#576f72;margin-left:auto}article{border:1px solid #dfebe7;border-radius:24px;background:white;overflow:hidden}.band{padding:28px clamp(20px,5vw,40px);color:#d8f6ee;background:linear-gradient(120deg,#0d2531,#0a514b)}
 h1{font-size:clamp(2rem,6vw,3rem);margin:4px 0;color:white;line-height:1.35}.small,time{font-size:.92rem}h2{font-size:1.3rem;line-height:1.5;margin:0}section,details{padding:24px clamp(20px,5vw,40px)}ul{padding-left:1.25em;margin:12px 0}li::marker{color:#008777}li+li{margin-top:6px}
 a{color:#086c60}a[download]{display:inline-block;padding:11px 20px;background:#08796c;color:#fff;font-weight:600;border-radius:12px;text-decoration:none;margin:10px 0}code{display:block;font:14px/1.55 monospace;overflow-wrap:anywhere;color:#52656b}summary{cursor:pointer;color:#096459;font-weight:650}details,.past{border-top:1px solid #e1eae9}.past{margin-top:20px;padding-top:18px}.past time{color:#687b80}footer{margin:22px 0;color:#52696e;font-size:.925rem}p{margin:10px 0}
+.past a[download]{padding:7px 14px;font-size:.9rem;font-weight:600;background:#e2f6ef;color:#066856}
+.past code{font-size:.8rem}.past .archived{color:#657980;font-size:.9rem}
 </style>
 <main>
 <header><svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="6" width="20" height="20" rx="5"/><path d="M11 1v5m5-5v5m5-5v5M11 26v5m5-5v5m5-5v5M1 11h5m-5 5h5m-5 5h5m20-10h5m-5 5h5m-5 5h5M11 12h10l-10 8h10"/></svg>Zephyr-S3<span>ESP32-S3 · 4 MiB</span></header>
@@ -21,14 +23,22 @@ function notes(parent,r,old){
  if(old)add(parent,'time',r.date)
  const list=add(parent,'ul','')
  for(const n of r.notes)add(list,'li',n)
+ if(old){
+  if(r.file)download(parent,r,true)
+  else add(parent,'span','仅有版本说明，未发布签名包').className='archived'
+ }
+}
+function download(parent,r,old){
+ if(!/^\d+\.\d+\.\d+$/.test(r.version) || r.file!=='firmware/v'+r.version+'.bin')return
+ const a=add(parent,'a',old?'下载 v'+r.version+' · '+Math.ceil(r.size/1024)+' KiB':'下载签名固件')
+ a.href=r.file; a.download='Zephyr-S3-v'+r.version+'.bin'
+ add(parent,'code','SHA-256  '+r.sha256)
 }
 fetch('releases.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(({latest:r,history})=>{
  el('version').textContent='v'+r.version
  el('date').textContent=r.date+' 发布 · '+Math.ceil(r.size/1024)+' KiB · ECDSA 签名'
  notes(el('latest'),r,false)
- const a=add(el('latest'),'a','下载签名固件')
- a.href=r.file; a.download=r.file.split('/').pop()
- add(el('latest'),'code','SHA-256  '+r.sha256)
+ download(el('latest'),r,false)
  for(const old of history){const d=add(el('history'),'div','');d.className='past';notes(d,old,true)}
 }).catch(()=>el('version').textContent='暂时无法获取版本，请刷新重试')
 </script></html>
